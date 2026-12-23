@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Bu dosyayı "NuGet.config" adıyla kopyalayın ve {YOUR_FEED_KEY} yerine
+     https://nuget.devexpress.com adresindeki kişisel besleme anahtarınızı yazın.
+     Anahtar kişiseldir: NuGet.config dosyasını sürüm kontrolüne eklemeyin. -->
+<configuration>
+  <packageSources>
+    <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
+    <add key="DevExpress" value="https://nuget.devexpress.com/{YOUR_FEED_KEY}/api/v3/index.json" />
+  </packageSources>
+</configuration>

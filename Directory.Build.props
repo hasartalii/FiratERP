@@ -1,0 +1,6 @@
+﻿<Project>
+  <PropertyGroup>
+    <!-- Kurulu DevExpress sürümünüzle eşleştirin (bu bilgisayarda kurulu: 25.1.5). README'deki "DevExpress sürümü" bölümüne bakın. -->
+    <DevExpressVersion Condition="'$(DevExpressVersion)' == ''">25.1.5</DevExpressVersion>
+  </PropertyGroup>
+</Project>

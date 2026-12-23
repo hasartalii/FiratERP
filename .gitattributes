@@ -1,0 +1,5 @@
+* text=auto
+*.pak binary
+*.png binary
+*.jpg binary
+tools/** linguist-vendored

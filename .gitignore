@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+NuGet.config
+_cikti/
+_istek_smoke.flag
+
+# Yerel tasarım kaynakları: uygulama bunların yerine Assets/ekranlar.pak dosyasını kullanır
+src/FiratERP.Desktop/Screens/
+tools/tasarim-donusturucu/
+*.html
+*.htm
+*.css
+*.js
