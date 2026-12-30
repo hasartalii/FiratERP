@@ -126,3 +126,7 @@ Her tabloda gruplama ve filtre satırı vardır. Şerit menüden Excel'e aktarma
 - `Design/Showcase.cs`: derinlik haritalı şehir fotoğrafları. Yeni fotoğraf için `Assets/Sehirler/<ad>.jpg` ve `<ad>_d.png` eklenir. Lisans ve fotoğrafçı adları `LISANS.txt` içindedir ve ekranda gösterilmelidir (CC BY-SA 4.0).
 - `Core/Services/AssistantEngine.cs`: asistanın yanıt motoru; cevaplar veritabanından kurulur. İsteğe bağlı dış yapay zekâ: `FIRATERP_AI_KEY` ortam değişkeni (`Common/ExternalAssistant.cs`).
 - Kart bilgisi hiçbir yere yazılmaz; gerçek tahsilat için sanal POS bağlantısı `PassengerWindow.Pay` içine eklenmelidir.
+
+## Proje raporu
+
+[240541064_Ali_Talip_HASAR_Proje_Raporu.docx](Rapor/240541064_Ali_Talip_HASAR_Proje_Raporu.docx)
